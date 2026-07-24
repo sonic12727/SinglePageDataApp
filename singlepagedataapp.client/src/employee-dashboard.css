@@ -1,0 +1,434 @@
+:root {
+    --sev-primary: #1a365d;
+    --sev-secondary: #2b6cb0;
+    --sev-danger: #e53e3e;
+    --sev-success: #38a169;
+    --sev-bg: #f7fafc;
+    --sev-card-bg: #ffffff;
+    --sev-text: #2d3748;
+    --sev-border: #e2e8f0;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background-color: var(--sev-bg);
+    color: var(--sev-text);
+}
+
+/* Изолированные классы с префиксом sev- */
+.sev-dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.sev-main-header {
+    border-bottom: 3px solid var(--sev-primary);
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+.sev-main-header__title {
+    color: var(--sev-primary);
+    margin: 0;
+    font-size: 24px;
+}
+
+.sev-dashboard-grid {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 30px;
+}
+
+@media (max-width: 900px) {
+    .sev-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.sev-section-title {
+    font-size: 18px;
+    color: var(--sev-primary);
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-left: 4px solid var(--sev-secondary);
+    padding-left: 10px;
+}
+
+/* Панель формы */
+.sev-form-panel {
+    background-color: var(--sev-card-bg);
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    height: fit-content;
+}
+
+.sev-employee-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sev-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sev-form-group__label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+.sev-form-group__input {
+    padding: 8px 12px;
+    border: 1px solid var(--sev-border);
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+}
+
+    .sev-form-group__input:focus {
+        border-color: var(--sev-secondary);
+        box-shadow: 0 0 0 2px rgba(43, 108, 176, 0.2);
+    }
+
+.sev-form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Уникальные кнопки */
+.sev-btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    flex: 1;
+    transition: background-color 0.2s;
+}
+
+.sev-btn--submit {
+    background-color: var(--sev-secondary);
+    color: white;
+}
+
+    .sev-btn--submit:hover {
+        background-color: #2c5282;
+    }
+
+.sev-btn--cancel {
+    background-color: #edf2f7;
+    color: #4a5568;
+}
+
+    .sev-btn--cancel:hover {
+        background-color: #e2e8f0;
+    }
+
+/* Панель таблицы */
+.sev-table-panel {
+    background-color: var(--sev-card-bg);
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.sev-data-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+.sev-data-table__th {
+    background-color: #f7fafc;
+    color: #4a5568;
+    font-weight: 600;
+    padding: 12px;
+    border-bottom: 2px solid var(--sev-border);
+}
+
+.sev-data-table__td {
+    padding: 12px;
+    border-bottom: 1px solid var(--sev-border);
+}
+
+.sev-data-table__tr:hover {
+    background-color: #f7fafc;
+}
+
+.sev-text-medium {
+    font-weight: 500;
+}
+
+.sev-action-group {
+    display: flex;
+    gap: 8px;
+}
+
+.sev-btn-icon {
+    background: none;
+    border: 1px solid var(--sev-border);
+    padding: 6px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+    .sev-btn-icon:hover {
+        background-color: #edf2f7;
+        transform: scale(1.05);
+    }
+
+.sev-system-loader {
+    text-align: center;
+    padding: 40px;
+    color: #718096;
+    font-style: italic;
+}
+
+/* Новые стили для формы входа */
+.sev-login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--sev-bg);
+}
+
+.sev-login-card {
+    background-color: var(--sev-card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 380px;
+}
+
+.sev-login-card__title {
+    color: var(--sev-primary);
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 20px;
+    text-align: center;
+    border-bottom: 2px solid var(--sev-border);
+    padding-bottom: 12px;
+}
+
+.sev-header-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.sev-user-badge {
+    font-size: 14px;
+    background-color: #e2e8f0;
+    padding: 4px 10px;
+    border-radius: 15px;
+    color: var(--sev-primary);
+    font-weight: 500;
+}
+
+/* Модификатор сетки для обычного пользователя */
+.sev-dashboard-grid--full {
+    grid-template-columns: 1fr;
+}
+
+/* Модальное окно подтверждения */
+.sev-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.sev-modal-card {
+    background-color: var(--sev-card-bg);
+    padding: 25px;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.sev-modal-card__title {
+    color: var(--sev-primary);
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+/* Подсветка строк сотрудников с высокой зарплатой */
+.sev-data-table__tr--high-salary {
+    background-color: #f3e8ff;
+}
+
+    /* Изменение фона при наведении для подсвеченной строки */
+    .sev-data-table__tr--high-salary:hover {
+        background-color: #e9d5ff;
+    }
+
+/* Общие стили для темной темы */
+body.dark-theme {
+    background-color: #121214;
+    color: #e1e1e6;
+}
+
+    /* Форма входа */
+    body.dark-theme .sev-login-wrapper {
+        background-color: #121214;
+    }
+
+    body.dark-theme .sev-login-card {
+        background-color: #1a1a1e;
+        border-color: #29292e;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    body.dark-theme .sev-login-card__title {
+        color: #ffffff;
+    }
+
+    /* Элементы форм (инпуты) */
+    body.dark-theme .sev-form-group__input {
+        background-color: #202024;
+        border-color: #323238;
+        color: #e1e1e6;
+    }
+
+        body.dark-theme .sev-form-group__input:focus {
+            border-color: #00875f;
+        }
+
+    body.dark-theme .sev-form-group__label {
+        color: #c4c4cc;
+    }
+
+    /* Боковая и основная панели */
+    body.dark-theme .sev-form-panel,
+    body.dark-theme .sev-table-panel {
+        background-color: #1a1a1e;
+        border-color: #29292e;
+        color: #e1e1e6;
+    }
+
+    body.dark-theme .sev-section-title {
+        color: #ffffff;
+        border-bottom-color: #29292e;
+    }
+
+    /* Контейнер фильтров */
+    body.dark-theme .sev-filters-container {
+        background-color: #202024 !important;
+        border-color: #29292e !important;
+    }
+
+        body.dark-theme .sev-filters-container .sev-form-group__label {
+            color: #a4a4ac !important;
+        }
+
+    /* Таблица сотрудников */
+    body.dark-theme .sev-data-table__th {
+        background-color: #202024;
+        color: #e1e1e6;
+        border-bottom: 2px solid #29292e;
+    }
+
+    body.dark-theme .sev-data-table__td {
+        border-bottom: 1px solid #29292e;
+        color: #c4c4cc;
+    }
+
+    body.dark-theme .sev-data-table__tr:hover {
+        background-color: #202024;
+    }
+
+    body.dark-theme .sev-data-table__tr--high-salary {
+        background-color: rgba(0, 135, 95, 0.1);
+    }
+
+        body.dark-theme .sev-data-table__tr--high-salary:hover {
+            background-color: rgba(0, 135, 95, 0.15);
+        }
+
+    /* Элементы хедера и бейджи */
+    body.dark-theme .sev-user-badge {
+        background-color: #29292e;
+        color: #e1e1e6;
+    }
+
+    body.dark-theme .sev-main-header {
+        border-bottom-color: #29292e;
+    }
+
+    body.dark-theme .sev-main-header__title {
+        color: #ffffff;
+    }
+
+/* Кнопки управления темой */
+.sev-theme-toggle-floating {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+}
+
+body.dark-theme .sev-theme-toggle-floating {
+    background: #1a1a1e;
+    border-color: #29292e;
+    color: #ffffff;
+}
+
+.sev-btn-theme-toggle {
+    background: none;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    transition: all 0.2s ease;
+}
+
+    .sev-btn-theme-toggle:hover {
+        background-color: #f7fafc;
+    }
+
+body.dark-theme .sev-btn-theme-toggle {
+    border-color: #4a5568;
+    color: #ffffff;
+}
+
+    body.dark-theme .sev-btn-theme-toggle:hover {
+        background-color: #29292e;
+    }

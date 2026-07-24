@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99F34D94-491F-46D3-1326-221DE9C1F975}|singlepagedataapp.client\\singlepagedataapp.client.esproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.client\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{99F34D94-491F-46D3-1326-221DE9C1F975}|singlepagedataapp.client\\singlepagedataapp.client.esproj|solutionrelative:singlepagedataapp.client\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|solutionrelative:singlepagedataapp.server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|solutionrelative:singlepagedataapp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|solutionrelative:singlepagedataapp.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.server\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|solutionrelative:singlepagedataapp.server\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.server\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|solutionrelative:singlepagedataapp.server\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.server\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|solutionrelative:singlepagedataapp.server\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99F34D94-491F-46D3-1326-221DE9C1F975}|singlepagedataapp.client\\singlepagedataapp.client.esproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.client\\src\\employee-dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{99F34D94-491F-46D3-1326-221DE9C1F975}|singlepagedataapp.client\\singlepagedataapp.client.esproj|solutionrelative:singlepagedataapp.client\\src\\employee-dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|solutionrelative:singlepagedataapp.server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.server\\singlepagedataapp.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|solutionrelative:singlepagedataapp.server\\singlepagedataapp.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{83B9B415-873C-49AD-ABBF-4694D73B64D8}|SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj|solutionrelative:singlepagedataapp.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99F34D94-491F-46D3-1326-221DE9C1F975}|singlepagedataapp.client\\singlepagedataapp.client.esproj|c:\\users\\user\\source\\repos\\singlepagedataapp\\singlepagedataapp.client\\src\\api\\employeeservice.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{99F34D94-491F-46D3-1326-221DE9C1F975}|singlepagedataapp.client\\singlepagedataapp.client.esproj|solutionrelative:singlepagedataapp.client\\src\\api\\employeeservice.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SinglePageDataApp.Server\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SinglePageDataApp.Server\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T17:14:29.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "SinglePageDataApp.Server\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Models\\Employee.cs",
+              "RelativeToolTip": "SinglePageDataApp.Server\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T18:18:01.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "SinglePageDataApp.Server\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "SinglePageDataApp.Server\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T17:44:45.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Program.cs",
+              "RelativeDocumentMoniker": "SinglePageDataApp.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Program.cs",
+              "RelativeToolTip": "SinglePageDataApp.Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T17:42:01.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\singlepagedataapp.client\\src\\App.jsx",
+              "RelativeDocumentMoniker": "singlepagedataapp.client\\src\\App.jsx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\singlepagedataapp.client\\src\\App.jsx",
+              "RelativeToolTip": "singlepagedataapp.client\\src\\App.jsx",
+              "ViewState": "AgIAALYBAAAAAAAAAAAAAJ8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-07-15T16:17:09.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "employeeService.js",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\singlepagedataapp.client\\src\\api\\employeeService.js",
+              "RelativeDocumentMoniker": "singlepagedataapp.client\\src\\api\\employeeService.js",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\singlepagedataapp.client\\src\\api\\employeeService.js",
+              "RelativeToolTip": "singlepagedataapp.client\\src\\api\\employeeService.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-15T16:13:45.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "SinglePageDataApp.Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\appsettings.json",
+              "RelativeToolTip": "SinglePageDataApp.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-15T16:12:02.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SinglePageDataApp.Server\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SinglePageDataApp.Server\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T16:02:35.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SinglePageDataApp.Server\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Models\\User.cs",
+              "RelativeToolTip": "SinglePageDataApp.Server\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:13:44.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "employee-dashboard.css",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\singlepagedataapp.client\\src\\employee-dashboard.css",
+              "RelativeDocumentMoniker": "singlepagedataapp.client\\src\\employee-dashboard.css",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\singlepagedataapp.client\\src\\employee-dashboard.css",
+              "RelativeToolTip": "singlepagedataapp.client\\src\\employee-dashboard.css",
+              "ViewState": "AgIAAKcBAAAAAAAAAAAAAKwBAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-16T18:55:40.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SinglePageDataApp.Server\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SinglePageDataApp.Server\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-16T17:54:21.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SinglePageDataApp.Server.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj",
+              "RelativeDocumentMoniker": "SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\SinglePageDataApp\\SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj",
+              "RelativeToolTip": "SinglePageDataApp.Server\\SinglePageDataApp.Server.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-16T18:25:33.408Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

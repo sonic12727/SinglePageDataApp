@@ -1,0 +1,158 @@
+# ============================
+# .NET / C# специфичные
+# ============================
+*.sln.docstates
+*.user
+*.suo
+*.cache
+*.pdb
+*.ilk
+*.meta
+*.tlb
+*.tlb.exp
+*.vshost.*
+*.manifest
+*.msp
+*.msp.msp
+*.log
+*.vspscc
+*.vssscc
+*.ncb
+*.aps
+*.ilk
+*.pch
+*.opensdf
+*.sdf
+*.dbmdl
+*.refactorlog
+*.ipdb
+*.iobj
+*.xml
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.sbr
+*.bsc
+*.exp
+*.obj
+*.lib
+*.res
+*.resources
+*.dll.config
+*.exe.config
+*.pidb
+*.mdmp
+*.mdf
+*.ldf
+*.tmp
+*.temp
+
+# Папки сборки и кеша .NET
+bin/
+obj/
+packages/
+lib/
+build/
+publish/
+node_modules/          # (React тоже использует, но отдельно)
+
+# Проекты .NET Core / .NET 5+
+project.lock.json
+project.fragment.lock.json
+*.lock.json
+.idea/
+.vs/
+.vscode/               # если не хотите хранить настройки VS Code
+*.suo
+*.userprefs
+*.csproj.user
+*.vbproj.user
+*.fsproj.user
+*.dbproj.user
+
+# ============================
+# React / Node.js специфичные
+# ============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+pids
+*.pid
+*.seed
+*.pid.lock
+lib-cov
+coverage
+*.lcov
+.nyc_output
+.grunt
+bower_components
+.lock-wscript
+build/Release
+jspm_packages/
+web_modules/
+*.tsbuildinfo
+.npm
+.eslintcache
+.stylelintcache
+.node_repl_history
+*.tgz
+.cache
+.parcel-cache
+.next
+out
+.nuxt
+dist
+.output
+.vuepress/dist
+.temp
+.svelte-kit/
+.vitepress/dist
+.vitepress/cache
+.docusaurus
+.serverless/
+.fusebox/
+.dynamodb/
+.firebase/
+.vscode-test
+.vite/
+
+# ============================
+# Файлы окружения (секреты)
+# ============================
+.env
+.env.*
+!.env.example
+!.env.local
+!.env.development.local
+!.env.test.local
+!.env.production.local
+
+# ============================
+# Общее для Windows / IDE
+# ============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.temp
+.cache
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+.vscode/
+!.vscode/settings.json   # если хотите исключить только часть
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
